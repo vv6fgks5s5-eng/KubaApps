@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kuba the Virtual Cat</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="auth-screen" id="auth-screen">
+      <div class="auth-card">
+        <div class="auth-badge">🐱</div>
+        <p class="eyebrow">Kuba • Secure sign-in</p>
+        <h1>Welcome back</h1>
+        <p class="auth-copy">
+          Connect real Apple or Google authentication later. This screen is ready for your official credentials.
+        </p>
+
+        <button class="auth-btn apple-btn" id="apple-signin" type="button">
+          <span class="auth-icon"></span>
+          <span>Sign in with Apple</span>
+        </button>
+
+        <button class="auth-btn google-btn" id="google-signin" type="button">
+          <span class="auth-icon">G</span>
+          <span>Sign in with Google</span>
+        </button>
+
+        <p class="auth-note">
+          Apple Sign In: add your Apple service ID in the auth config block in the JavaScript file.
+          Google Sign-In: add your Google client ID in the same config block.
+        </p>
+
+        <button class="preview-btn" id="preview-app" type="button">Continue to app preview</button>
+        <p class="auth-status" id="auth-status">No authentication is active yet.</p>
+      </div>
+    </div>
+
+    <div class="app-shell hidden" id="app-shell">
+      <section class="phone-frame">
+        <header class="hero-card">
+          <div class="hero-top">
+            <div>
+              <p class="eyebrow">Virtual Pet • Mobile App</p>
+              <h1>Kuba</h1>
+              <p class="hero-text">
+                A cozy blue world where every tap brings a little joy.
+              </p>
+            </div>
+            <div class="coin-pill">0 Meow Coins</div>
+          </div>
+
+          <div class="photo-placeholder" aria-label="Kuba photo placeholder">
+            <div class="photo-glow"></div>
+            <div class="photo-content">
+              <span class="photo-icon">🐱</span>
+              <p>Photo placeholder</p>
+            </div>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat-card">
+              <span>Energy</span>
+              <strong>92%</strong>
+            </div>
+            <div class="stat-card">
+              <span>Mood</span>
+              <strong id="status-mood">Ready</strong>
+            </div>
+          </div>
+
+          <div class="hero-actions">
+            <button id="theme-toggle" class="ghost-btn" type="button">☁️ Mood</button>
+            <div id="live-time" class="live-time">--:--</div>
+          </div>
+        </header>
+
+        <main class="menu-grid" aria-label="Kuba menu">
+          <button class="menu-card accent-azure" type="button" data-title="Food & Water" data-message="A tasty bite and fresh water keep Kuba smiling.">
+            <span class="card-icon">🥣</span>
+            <span class="card-label">Food & Water</span>
+          </button>
+
+          <button class="menu-card accent-sky" type="button" data-title="Fishing" data-message="A calm fishing break helps Kuba relax.">
+            <span class="card-icon">🎣</span>
+            <span class="card-label">Fishing</span>
+          </button>
+
+          <button class="menu-card accent-sea" type="button" data-title="Aquarium" data-message="Glowing bubbles and gentle fish calm Kuba down.">
+            <span class="card-icon">🐠</span>
+            <span class="card-label">Aquarium</span>
+          </button>
+
+          <button class="menu-card accent-gold" type="button" data-title="Walks" data-message="A lovely stroll through town gives Kuba extra energy.">
+            <span class="card-icon">🚶</span>
+            <span class="card-label">Walks</span>
+          </button>
+
+          <button class="menu-card accent-lilac" type="button" data-title="Tasks" data-message="Daily missions bring rewards and cozy progress.">
+            <span class="card-icon">✅</span>
+            <span class="card-label">Tasks</span>
+          </button>
+
+          <button class="menu-card accent-violet" type="button" data-title="Shop" data-message="New toys and accessories are waiting in the shop.">
+            <span class="card-icon">🛍️</span>
+            <span class="card-label">Shop</span>
+          </button>
+
+          <button class="menu-card accent-blue" type="button" data-title="News" data-message="Fresh updates from Kuba’s world arrive here.">
+            <span class="card-icon">📰</span>
+            <span class="card-label">News</span>
+          </button>
+
+          <button class="menu-card accent-amber" type="button" data-title="Premium" data-message="Premium perks make Kuba feel extra special.">
+            <span class="card-icon">✨</span>
+            <span class="card-label">Premium</span>
+          </button>
+
+          <button class="menu-card accent-pink" type="button" data-title="Settings" data-message="Personalize Kuba’s little universe.">
+            <span class="card-icon">⚙️</span>
+            <span class="card-label">Settings</span>
+          </button>
+
+          <button class="menu-card feature-card accent-ice" type="button" data-title="Pet Kuba" data-message="A cozy cuddle session makes Kuba purr with joy.">
+            <span class="card-icon">🐾</span>
+            <span class="card-label">Pet Kuba</span>
+          </button>
+        </main>
+      </section>
+    </div>
+
+    <script src="auth-config.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
